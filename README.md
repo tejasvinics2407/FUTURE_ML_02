@@ -7,7 +7,15 @@ This project uses Natural Language Processing and Machine Learning to automatica
 - 47,837 support tickets
 - 2 columns: Document and Topic_group
 - 8 ticket categories
+  
+### Dataset Setup
+The datasets are not included in this repository.
 
+Download the following CSV files and place them inside the `data/` folder:
+- `all_tickets_processed_improved_v3.csv` — main dataset used for model training.
+- `customer_support_tickets.csv` — used for initial data exploration.
+
+Ensure the filenames match exactly before running the notebook.
 ## Technologies
 - Python
 - Pandas and NumPy
